@@ -15,3 +15,8 @@ unknown
 
 - Global settings for macOS mojave  
 Turn off: System Preferences - General - `Use font smoothing when available`.
+
+
+# notes
+
+original release: http://files.kaoriya.net/fonts/bdfUMplus-20060605.tar.bz2
