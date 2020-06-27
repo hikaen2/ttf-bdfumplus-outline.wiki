@@ -1,4 +1,4 @@
-# How to disable anti-aliasing
+# Tips: How to disable anti-aliasing
 
 - Terminal on macOS mojave  
 Turn off `Antialias Text` on Profiles.
